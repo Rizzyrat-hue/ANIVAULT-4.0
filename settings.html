@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings - Anime Vault</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+ <div>
+  <h1>⚙️ Settings</h1>
+  <p>Anime Vault 3.0 · Powered by AniList</p>
+ </div>
+ <button id="themeBtn" class="theme-btn">🌙</button>
+</header>
+<section class="panel">
+ <h2>Appearance</h2>
+ <p>Switch between light and dark with the button at the top.</p>
+</section>
+<section class="panel">
+ <h2>Your data</h2>
+ <div class="settings-row"><span>Save a backup of your vault</span><button id="exportBtn">💾 Export</button></div>
+ <div class="settings-row"><span>Restore from a backup file</span>
+  <label class="import-label">📂 Import<input id="importFile" type="file" accept=".json"></label></div>
+ <div class="settings-row"><span>Delete every anime in your vault</span><button id="clearBtn" class="danger">🗑 Clear vault</button></div>
+</section>
+<section class="panel">
+ <h2>About</h2>
+ <p>Anime Vault 3.0 beta. Anime info comes from AniList. Your vault is saved in this browser only, so export a backup now and then.</p>
+ <div class="settings-row"><a class="back-link" href="index.html">← Back to your vault</a></div>
+</section>
+<script src="common.js"></script>
+<script src="settings.js"></script>
+</body>
+</html>
