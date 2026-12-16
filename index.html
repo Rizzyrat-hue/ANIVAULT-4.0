@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime Vault 3.0</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+ <div>
+  <h1>🌸 Anime Vault</h1>
+  <p>Powered by AniList</p>
+ </div>
+ <button id="themeBtn" class="theme-btn" aria-label="Toggle light and dark mode">🌙</button>
+</header>
+
+<section class="stats">
+ <div class="stat-card"><div class="stat-title">Anime</div><div id="totalAnime" class="stat-number">0</div></div>
+ <div class="stat-card"><div class="stat-title">Average</div><div id="avgRating" class="stat-number">0</div></div>
+ <div class="stat-card"><div class="stat-title">Favorites</div><div id="favoriteCount" class="stat-number">0</div></div>
+ <div class="stat-card"><div class="stat-title">Episodes</div><div id="episodeCount" class="stat-number">0</div></div>
+</section>
+
+<section class="panel">
+ <h2>🔍 Search AniList</h2>
+ <div class="search-wrapper">
+  <input id="animeSearch" placeholder="Search anime...">
+  <button id="searchAniListBtn">Search</button>
+ </div>
+ <div id="searchResults"></div>
+</section>
+
+<section class="quick-actions">
+ <button id="randomAnimeBtn">🎲 Random Anime</button>
+ <button id="exportBtn">💾 Export</button>
+ <label class="import-label">📂 Import<input id="importFile" type="file" accept=".json"></label>
+</section>
+
+<section class="panel">
+ <div class="toolbar">
+  <input id="search" placeholder="Search your vault">
+  <select id="filterStatus">
+   <option value="all">All</option>
+   <option value="plan">Planning</option>
+   <option value="watched">Watched</option>
+   <option value="unfinished">Unfinished</option>
+  </select>
+ </div>
+ <div class="quick-filters">
+  <button class="filter-pill active" data-filter="all">All</button>
+  <button class="filter-pill" data-filter="favorites">❤️ Favorites</button>
+  <button class="filter-pill" data-filter="plan">📺 Plan</button>
+  <button class="filter-pill" data-filter="watched">✅ Watched</button>
+  <button class="filter-pill" data-filter="unfinished">⏸️ Unfinished</button>
+ </div>
+</section>
+
+<section class="panel">
+ <h2>🏆 Achievements</h2>
+ <div id="achievements" class="achievement-grid"></div>
+</section>
+
+<section>
+ <div class="section-title">❤️ Favorites</div>
+ <div id="favorites" class="anime-grid"></div>
+</section>
+
+<section>
+ <div class="section-title">🏆 Tier List</div>
+ <div class="tier-container">
+  <div class="tier-column"><h3>S Tier</h3><div id="S" class="tier-list"></div></div>
+  <div class="tier-column"><h3>A Tier</h3><div id="A" class="tier-list"></div></div>
+  <div class="tier-column"><h3>B Tier</h3><div id="B" class="tier-list"></div></div>
+  <div class="tier-column"><h3>C Tier</h3><div id="C" class="tier-list"></div></div>
+  <div class="tier-column"><h3>D Tier</h3><div id="D" class="tier-list"></div></div>
+ </div>
+</section>
+
+<section>
+ <div class="section-title">📚 Collection</div>
+ <div class="status-grid">
+  <div class="status-column"><h3>📺 Planning</h3><div id="plan" class="list"></div></div>
+  <div class="status-column"><h3>✅ Watched</h3><div id="watched" class="list"></div></div>
+  <div class="status-column"><h3>⏸️ Unfinished</h3><div id="unfinished" class="list"></div></div>
+ </div>
+</section>
+
+<div id="animeModal" class="modal hidden">
+ <div class="modal-content">
+  <button id="closeModalBtn" aria-label="Close">✕</button>
+  <div id="modalBody"></div>
+ </div>
+</div>
+
+<button id="fabButton" class="fab" aria-label="Add anime">➕</button>
+
+<nav class="mobile-nav">
+ <button data-tab="home" aria-label="Home">🏠</button>
+ <button data-tab="favorites" aria-label="Favorites">❤️</button>
+ <button data-tab="tiers" aria-label="Tier list">🏆</button>
+ <button data-tab="stats" aria-label="Stats">📊</button>
+ <button data-tab="settings" aria-label="Settings">⚙️</button>
+</nav>
+
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
